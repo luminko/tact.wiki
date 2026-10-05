@@ -1,0 +1,34 @@
+The device sits on the hill. Every time a player reaches it, they touch their team's colour to score a
+point. Most points wins.
+
+## Setup
+
+<img src="images/setup-teams.png" width="360" alt="Number of teams">
+
+1. **GAME DURATION**
+2. **PLAYERS** (when hosting with devices joined)
+3. **NUMBER OF TEAMS**: 2–4
+4. **READY**
+
+## Playing
+
+<img src="images/king-of-the-hill-game.png" width="360" alt="King of the hill game">
+
+The screen shows the game clock and one tile per team with its points.
+
+- **Touch your team's tile** to score a point. The tile flashes, "+1" floats off it and a sound plays
+  (Game sound effects).
+- **UNDO** takes back the last point (its border shows which team's point it would undo).
+- With the controller, each colour button scores for the team of that colour.
+
+## Winning
+
+The team with the most points when time runs out wins.
+
+## Multiplayer
+
+Every linked device has every team; the host adds up each team's points across all devices.
+
+## Stats
+
+Points per team, wins, the most points in a game, and the closest game.
