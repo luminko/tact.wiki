@@ -7,7 +7,7 @@ team tries to disarm it before the fuse runs out.
 
 1. **GAME DURATION**
 2. **PLAYERS** (when hosting with devices joined)
-3. **THE BOMB**: choose the scenario
+3. **THE BOMB**: tap a scenario to choose it
    - **ARM & DISARM**: the bomb starts safe. Infiltrators must arm it, then the fuse starts.
    - **DISARM ONLY**: the bomb starts armed and goes off when the game time runs out. Response must
      disarm it before then.

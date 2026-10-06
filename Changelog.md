@@ -2,6 +2,18 @@ Versions are `major.minor.patch`: the minor number goes up for new features, the
 and interface changes. Published versions are on the
 [GitHub Releases page](https://github.com/luminko/tact/releases); see [Updating](Updating).
 
+## 1.5 — Controller
+
+### 1.5.0
+- **Full controller support.** Every menu, setup screen and game can be played with an optional handheld
+  controller: the stick moves a highlight, a button confirms. See [Controller](Controller).
+- **Settings → CONTROLLER:** choose what each button does (confirm, back, home or extra) and its colour, to
+  match your controller.
+- **Team colours follow your buttons.** A new TEAM COLOURS step picks which colours play; every team mode
+  remembers them.
+- STATS → SESSIONS shows each session's game time.
+- Minor UI improvements and fixes.
+
 ## 1.4 — Underworld Commandos
 
 ### 1.4.0

@@ -2,8 +2,8 @@ The device is the bomb, like [DETONATION](Detonation), but it's armed and disarm
 arrows** (up, down, left, right) instead of holding a button. The **Infiltrators** try to arm it and make
 sure it goes off; the **Response** team tries to disarm it before the fuse runs out.
 
-Arrows are entered on the screen, or with the stick when a joystick controller is plugged in (the on-screen
-arrows are then hidden).
+Arrows are entered on the screen, or with the stick when a [controller](Controller) is plugged in (the
+on-screen arrows are then hidden).
 
 ## Setup
 
@@ -11,7 +11,7 @@ arrows are then hidden).
 
 1. **GAME DURATION**
 2. **PLAYERS** (when hosting with devices joined)
-3. **THE BOMB**: choose the scenario
+3. **THE BOMB**: tap a scenario to choose it
    - **ARM & DISARM**: the bomb starts safe. Infiltrators make up a sequence to arm it, then the fuse
      starts.
    - **DISARM ONLY**: the bomb starts armed with a random sequence, and goes off when the game time runs

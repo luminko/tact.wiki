@@ -7,8 +7,9 @@ point. Most points wins.
 
 1. **GAME DURATION**
 2. **PLAYERS** (when hosting with devices joined)
-3. **NUMBER OF TEAMS**: 2–4
-4. **READY**
+3. **NUMBER OF TEAMS**: 2–4: tap one to choose it
+4. **TEAM COLOURS**: which of your colours play (see [Controller](Controller#teams-follow-the-button-colours)); last time's are picked already
+5. **READY**
 
 ## Playing
 
@@ -19,7 +20,7 @@ The screen shows the game clock and one tile per team with its points.
 - **Touch your team's tile** to score a point. The tile flashes, "+1" floats off it and a sound plays
   (Game sound effects).
 - **UNDO** takes back the last point (its border shows which team's point it would undo).
-- With the controller, each colour button scores for the team of that colour.
+- With the [controller](Controller), each team's button scores for that team.
 
 ## Winning
 

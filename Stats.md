@@ -17,7 +17,7 @@ one session is one power-on, numbered 1, 2, 3… Games within a session show the
 
 <img src="images/stats-sessions.png" width="360" alt="Sessions"> <img src="images/stats-session.png" width="360" alt="A session"> <img src="images/stats-game.png" width="360" alt="A game">
 
-The **SESSIONS** tab lists the sessions kept.
+The **SESSIONS** tab lists the sessions kept, each with its number of games and its total game time.
 
 - **Tap a session** for its game time, number of games, longest game and **winning team** (the team
   with the most wins that session), then one row per game.

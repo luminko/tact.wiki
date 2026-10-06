@@ -59,15 +59,5 @@ same setup; **GAME MODES** returns to the mode list. Every finished game is save
 
 ## Controller (optional)
 
-TACT supports an optional handheld controller with a stick and four colour buttons, as an alternative to the
-touchscreen.
-
-| Control | Action |
-|---|---|
-| Stick left / right | Move between buttons and controls |
-| Stick up / down | Change the selected value |
-| Right button | Next / confirm |
-| Bottom button | Back / cancel |
-
-In games, the colour buttons act for the team of that colour (for example, capture for that team in
-DOMINATION). Controller support is new.
+TACT can also be used with an optional handheld controller: a stick and four buttons. See
+[Controller](Controller).

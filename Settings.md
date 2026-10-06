@@ -1,4 +1,4 @@
-**SETTINGS** has three tabs. Changes are saved straight away and kept when the device is switched off.
+**SETTINGS** has four tabs. Changes are saved straight away and kept when the device is switched off.
 
 ## SYSTEM
 
@@ -40,3 +40,9 @@ own volume, independent of the other sounds.
 |---|---|---|---|
 | Default game time | 1–99 min | 10 min | Where GAME DURATION starts in every mode's setup |
 | Game start countdown | 0–60 s | 10 s | The countdown before a game starts (can be changed on READY) |
+
+## CONTROLLER
+
+A picture of the controller. Tap a button (or highlight it and confirm) to set its **job** (CONFIRM, BACK,
+HOME, EXTRA or NONE) and its **colour**, to match your controller. The defaults are right CONFIRM, bottom BACK,
+top HOME and left EXTRA. Team colours follow the button colours. See [Controller](Controller).

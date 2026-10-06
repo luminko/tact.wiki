@@ -4,7 +4,7 @@ Bring a terminal back online, step by step, before the clock runs out. Each step
 minigame, picked at random; finishing one moves straight on to the next. Finish every step in time and
 it's **MISSION SUCCESS: ALL SYSTEMS OPERATIONAL**; if time runs out first, **MISSION FAILED**.
 
-Every minigame works by touch or with the joystick controller.
+Every minigame works by touch or with the [controller](Controller).
 
 ## Setup
 

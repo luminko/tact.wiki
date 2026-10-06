@@ -7,9 +7,12 @@ go back to the device and tap their team's colour to respawn.
 
 1. **GAME DURATION**
 2. **PLAYERS** (when hosting with devices joined)
-3. **NUMBER OF TEAMS**: 2–4 (single device only; in multiplayer the teams are the linked devices)
-4. **LIVES PER TEAM**: 1–99, or tick **UNLIMITED LIVES**
-5. **READY**
+3. **NUMBER OF TEAMS**: 2–4: tap one to choose it (single device only; in multiplayer the teams are the linked
+   devices)
+4. **TEAM COLOURS**: which of your colours play (single device only; see
+   [Controller](Controller#teams-follow-the-button-colours)); last time's are picked already
+5. **LIVES PER TEAM**: 1–99, or tick **UNLIMITED LIVES**
+6. **READY**
 
 ## Playing
 

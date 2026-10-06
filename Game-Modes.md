@@ -12,7 +12,8 @@
 Every mode's setup starts with **GAME DURATION**, and ends on a **READY** screen with the start
 countdown ([Getting started](Getting-Started#setting-up-a-game)).
 
-Team colours are **RED**, **BLUE**, **GREEN** and **YELLOW**.
+Team colours are the colours of your controller's buttons (by default **RED**, **BLUE**, **GREEN** and **WHITE**),
+chosen in each team mode's **TEAM COLOURS** step ([Controller](Controller#teams-follow-the-button-colours)).
 
 CLASSIFIED missions need clearance first ([Clearance](Clearance)). Until then they show **CLASSIFIED**
 and are listed last.

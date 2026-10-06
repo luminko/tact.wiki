@@ -6,7 +6,7 @@ winner and keeps the stats. Several TACT devices can link over Wi-Fi and play on
 
 ![TACT main menu](images/main-menu.png)
 
-> **Version 1.4.0.** New versions are published on the
+> **Version 1.5.0.** New versions are published on the
 > [GitHub Releases page](https://github.com/luminko/tact/releases) and can be installed from the device
 > ([Updating](Updating)).
 
@@ -22,7 +22,8 @@ winner and keeps the stats. Several TACT devices can link over Wi-Fi and play on
   control it, and every device's live stats ([Phone remote](Phone-Remote)).
 - **Stats**: every game is recorded, per power-on session, with an all-time summary per game mode.
 - **Sounds**: game sound effects, and a location beep that helps you find a device on the field.
-- **Touchscreen** with large, high-contrast controls, plus optional support for a small joystick controller.
+- **Touchscreen** with large, high-contrast controls, and full support for an optional handheld controller:
+  every menu and game works with its stick and buttons ([Controller](Controller)).
 
 ## Documentation
 
@@ -34,6 +35,7 @@ winner and keeps the stats. Several TACT devices can link over Wi-Fi and play on
 | [Phone remote](Phone-Remote) | Control the host and watch every device's live stats from a phone |
 | [Stats](Stats) | Sessions, the summary, and clearing stats |
 | [Settings](Settings) | Every setting, and what it does |
+| [Controller](Controller) | Using TACT with the optional handheld controller, and setting up its buttons |
 | [Clearance](Clearance) | Registering your device, and clearance codes for CLASSIFIED missions |
 | [Updating](Updating) | Checking for and installing new versions |
 | [Updating by USB](Updating-by-USB) | Updating with a computer and a USB cable |

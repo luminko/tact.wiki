@@ -6,6 +6,7 @@
 - [Phone remote](Phone-Remote)
 - [Stats](Stats)
 - [Settings](Settings)
+- [Controller](Controller)
 - [Clearance](Clearance)
 
 **[Game modes](Game-Modes)**

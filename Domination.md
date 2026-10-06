@@ -7,9 +7,10 @@ most time wins.
 
 1. **GAME DURATION**
 2. **PLAYERS** (when hosting with devices joined)
-3. **NUMBER OF TEAMS**: 2–4
-4. **CAPTURE TIME**: how long a tile must be held to capture, 0–10 s. At 0 a single tap captures.
-5. **READY**
+3. **NUMBER OF TEAMS**: 2–4: tap one to choose it
+4. **TEAM COLOURS**: which of your colours play (see [Controller](Controller#teams-follow-the-button-colours)); last time's are picked already
+5. **CAPTURE TIME**: how long a tile must be held to capture, 0–10 s. At 0 a single tap captures.
+6. **READY**
 
 ## Playing
 
@@ -23,7 +24,7 @@ tile per team with the time that team has held the point.
 - On capture, the tile fills with the team colour and its clock runs until another team captures.
 - A sound plays on every capture (Game sound effects).
 
-With the controller, each colour button captures for the team of that colour.
+With the [controller](Controller), each team's button captures for that team.
 
 ## Winning
 
