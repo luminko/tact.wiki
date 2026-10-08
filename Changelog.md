@@ -4,6 +4,21 @@ and interface changes. Published versions are on the
 
 ## 1.5 — Controller
 
+### 1.5.1
+- **More reliable multiplayer.** Linked devices reconnect on their own if they drop out, and the status bar
+  shows RECONNECTING while they do. A device that fails to sync is retried automatically until the game
+  starts.
+- If the host leaves after syncing a game, the linked devices cancel it too.
+- The READY screen shows each device in its own colour, and a device's tick clears when the game settings
+  change.
+- TEAM COLOURS: NEXT is selected straight away, and when there are as many teams as devices, each team uses
+  its device's colour.
+- STATS: team colour names now match the colours shown.
+- PASSCODE: choosing RANDOM codes for several devices no longer jumps back to the home screen.
+- The battery level shows 100% when fully charged.
+- Fixed a crash on linked devices at the end of some games.
+- Minor UI improvements and fixes.
+
 ### 1.5.0
 - **Full controller support.** Every menu, setup screen and game can be played with an optional handheld
   controller: the stick moves a highlight, a button confirms. See [Controller](Controller).

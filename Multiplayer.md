@@ -75,7 +75,7 @@ when it is. The Wi-Fi icon at the top turns grey while the radio rests.
 ## Leaving
 
 - On the host: **CONNECTIVITY → END SESSION** ends the session for everyone.
-- On a joined device: **CONNECTIVITY → DISCONNECT FROM SESSION**.
+- On a joined device: **CONNECTIVITY → DISCONNECT**.
 
 ## How each mode plays across devices
 
