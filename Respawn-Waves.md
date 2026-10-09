@@ -1,3 +1,5 @@
+> **In short:** The device holds a spawn point and sends the waiting players back in waves, on a fixed timer. Made for zombie and attack-and-defend games.
+
 The device sits at a spawn point and releases the players waiting there in **waves**. Players who are hit
 go back to the spawn and wait for the next respawn before going out again.
 

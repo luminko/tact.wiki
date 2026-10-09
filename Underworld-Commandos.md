@@ -1,3 +1,5 @@
+> **In short:** Bring the terminal back online: clear a chain of random minigames before the clock runs out. Every step done: mission success.
+
 > **CLASSIFIED.** UNDERWORLD COMMANDOS is played with a clearance code: see [Clearance](Clearance).
 
 Bring a terminal back online, step by step, before the clock runs out. Each step is a different

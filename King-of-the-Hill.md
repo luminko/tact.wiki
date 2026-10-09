@@ -1,3 +1,5 @@
+> **In short:** The device is the hill. While your team holds it, tap your colour to score. Most points when the clock stops wins.
+
 The device sits on the hill. Every time a player reaches it, they touch their team's colour to score a
 point. Most points wins.
 

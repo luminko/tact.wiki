@@ -1,3 +1,5 @@
+> **In short:** DETONATION with a code. Infiltrators set and confirm a sequence of arrows to arm the bomb; Response must enter it in order to disarm.
+
 The device is the bomb, like [DETONATION](Detonation), but it's armed and disarmed with a **sequence of
 arrows** (up, down, left, right) instead of holding a button. The **Infiltrators** try to arm it and make
 sure it goes off; the **Response** team tries to disarm it before the fuse runs out.

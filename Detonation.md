@@ -1,3 +1,5 @@
+> **In short:** The device is the bomb. Infiltrators hold to arm it; Response hold to disarm it before the fuse burns out. Boom: Infiltrators win. Disarmed, or never armed: Response win.
+
 The device is the bomb. The **Infiltrators** try to arm it and make sure it goes off; the **Response**
 team tries to disarm it before the fuse runs out.
 

@@ -1,3 +1,5 @@
+> **In short:** One control point. Hold your team's colour to capture it; its clock then runs for you until someone takes it back. Most time in control wins.
+
 The device is a control point. Teams capture it by holding their colour; the team that holds it for the
 most time wins.
 

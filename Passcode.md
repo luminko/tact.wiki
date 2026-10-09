@@ -1,3 +1,5 @@
+> **In short:** Crack the secret code before the timer runs out. Every wrong guess locks the keypad for a penalty.
+
 The device is locked with a numeric code. Players have to find the code (hidden on the field, won from a
 challenge, etc.) and enter it before time runs out.
 

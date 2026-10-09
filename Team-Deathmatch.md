@@ -1,3 +1,5 @@
+> **In short:** The device is your respawn point. Hit? Come back and tap your team to respawn: each costs a life. Run out and you're eliminated. Last team standing, or fewest deaths, wins.
+
 The device sits at the respawn point and counts each team's respawn tickets. When a player is hit, they
 go back to the device and tap their team's colour to respawn.
 
