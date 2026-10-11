@@ -48,11 +48,18 @@ second:
 | PASSCODE | Code length, wrong codes, penalty time left |
 | RESPAWN WAVES | Current wave, time to the next wave, wave interval |
 | SEQUENCE | Bomb state, sequence length, armed at, fuse left, arrows entered, wrong arrows |
+| SUPPLY DROP | Drop open or standby, time left, drops so far, drops claimed here |
 | TEAM DEATHMATCH | Deaths, lives left, spawn rate and last respawn per team |
 | UNDERWORLD COMMANDOS | Current step and its objective, time on this step, each finished step's time |
 
 Team stats are shown side by side, one column per team. When a device's game ends, it shows how it
 finished.
+
+## Stats only
+
+Turn off **Show the host's screen** to use the remote for stats only: the host stops sending its screen,
+which leaves more of the network for the devices (best with several devices linked). The phone remembers
+the choice. Turn it back on to see and control the host's screen again.
 
 ## Disconnecting and reconnecting
 

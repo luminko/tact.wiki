@@ -6,6 +6,7 @@
 | [PASSCODE](Passcode) | Find and enter the code before time runs out | — | ✓ | ✓ |
 | [RESPAWN WAVES](Respawn-Waves) | Players respawn together in timed waves (zombie infection) | — | ✓ | ✓ |
 | [SEQUENCE](Sequence) | DETONATION with arrow sequences instead of holds | Infiltrators vs Response | ✓ | ✓ |
+| [SUPPLY DROP](Supply-Drop) (CLASSIFIED) | Supply drops land at random across the devices; hold your colour to claim one before it's gone | 2–4 colours | ✓ | ✓ |
 | [UNDERWORLD COMMANDOS](Underworld-Commandos) (CLASSIFIED) | Bring a terminal back online: 1–5 random minigames against the clock | — | ✓ | ✓ |
 | [TEAM DEATHMATCH](Team-Deathmatch) | Respawn tickets per team; last team standing, or fewest deaths, wins | 2–4 colours | ✓ | ✓ |
 
@@ -16,4 +17,7 @@ Team colours are the colours of your controller's buttons (by default **RED**, *
 chosen in each team mode's **TEAM COLOURS** step ([Controller](Controller#teams-follow-the-button-colours)).
 
 CLASSIFIED missions need clearance first ([Clearance](Clearance)). Until then they show **CLASSIFIED**
-and are listed last.
+and are listed after the other modes.
+
+**COMING SOON**: DATA HEIST, DEAD DROP, INTEL SWEEP and VIP ESCORT are on the GAME MODES screen already
+and arrive in future updates. Tap **INFO** and a tile to read what each one is about.

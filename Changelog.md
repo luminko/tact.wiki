@@ -2,6 +2,34 @@ Versions are `major.minor.patch`: the minor number goes up for new features, the
 and interface changes. Published versions are on the
 [GitHub Releases page](https://github.com/luminko/tact/releases); see [Updating](Updating).
 
+## 1.6 — Mesh network
+
+### 1.6.0
+- **Devices relay for each other.** A device out of the Wi-Fi network's range keeps playing: its messages
+  hop through the other devices to the host and back. Syncing, starting, playing and results all work
+  this way, and the host gets an acknowledgement from every device. See [Multiplayer](Multiplayer).
+- **TEST CONNECTIONS** (CONNECTIVITY → TEST LINKS on the host): every device pinged every 5 seconds,
+  showing WI-FI, RELAY or NO LINK, response time, signal and answers.
+- A yellow **NO LINK** warning in every multiplayer game while a device can't reach the host.
+- **New CLASSIFIED mission: SUPPLY DROP.** Drops land at random across the devices with a siren; hold your
+  team's colour to claim one before it's gone, with overtime if a hold is still going. Its own stats and
+  live stats on the phone remote. See [Supply Drop](Supply-Drop).
+- **INFO** on GAME MODES: a short summary of every mode (or the controller's extra button). Tapping the
+  selected tile again opens it.
+- **COMING SOON**: DATA HEIST, DEAD DROP, INTEL SWEEP and VIP ESCORT, listed last in their own colour.
+- **Battery**: warnings at 10% and 5%, and when the battery is empty TACT shows BATTERY EMPTY and turns
+  itself off to protect it. See [Charging](Charging).
+- **The keyboard works with the controller** (device name, Wi-Fi passwords): the stick moves over the
+  keys, confirm types, back deletes and extra jumps to ✓.
+- JOIN WI-FI no longer says "No networks found" while TACT is still trying the last network it joined.
+- ABOUT shows the device's **serial number**.
+- Phone remote: a **stats only** mode, leaving more of the network for the devices.
+- Devices linked to a host can no longer open GAME MODES.
+- NUMBER OF TEAMS shows the team colours.
+- PASSCODE: with the controller, right from the last digit of the code goes to CONFIRM.
+- Long messages wrap instead of being cut off; READY shows the start countdown in its status line.
+- Minor UI improvements and fixes.
+
 ## 1.5 — Controller
 
 ### 1.5.1

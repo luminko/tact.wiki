@@ -11,7 +11,8 @@ challenge, etc.) and enter it before time runs out.
 2. **PLAYERS** (when hosting with devices joined)
 3. **CODE LENGTH**: 1–6 digits
 4. **SET CODE**: pick each digit, or generate a random code. In multiplayer, the host sets a separate
-   code for each device (each can be edited or randomised).
+   code for each device (each can be edited or randomised). With the controller, pushing the stick
+   right from the last digit goes to **CONFIRM**.
 5. **INCORRECT CODE PENALTY**: 0–99 seconds of lock-out after a wrong code
 6. **READY**
 

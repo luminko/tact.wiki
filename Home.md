@@ -6,7 +6,7 @@ winner and keeps the stats. Several TACT devices can link over Wi-Fi and play on
 
 ![TACT main menu](images/main-menu.png)
 
-> **Version 1.5.0.** New versions are published on the
+> **Version 1.6.0.** New versions are published on the
 > [GitHub Releases page](https://github.com/luminko/tact/releases) and can be installed from the device
 > ([Updating](Updating)).
 
@@ -30,6 +30,7 @@ winner and keeps the stats. Several TACT devices can link over Wi-Fi and play on
 | Page | What's in it |
 |---|---|
 | [Getting started](Getting-Started) | The device, the main menu, and how a game is set up and started |
+| [Charging](Charging) | Charging by USB, battery life, low battery and storing TACT |
 | [Game modes](Game-Modes) | How each mode is set up, played and won |
 | [Multiplayer](Multiplayer) | Networks, hosting and joining, dropped connections |
 | [Phone remote](Phone-Remote) | Control the host and watch every device's live stats from a phone |

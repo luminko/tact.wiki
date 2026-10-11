@@ -24,6 +24,11 @@ the link state when the device is part of a multiplayer session.
 
 - **Favourites**: press and hold a tile to make it a favourite. Favourites move to the front and show
   a star in the top-right corner. Press and hold again to remove it.
+- **What's this mode?** Tap **INFO**, then a tile, for a short summary of the mode (tap the same tile
+  again to open it). With the [controller](Controller), the button set to **extra** shows the summary of
+  the highlighted mode.
+- Modes marked **COMING SOON** are on their way in a future update. They're listed last.
+- On a device linked to a host, GAME MODES can't be opened: the host picks the game.
 
 ## Setting up a game
 

@@ -27,6 +27,13 @@ Each button has a **job**. The defaults:
 
 A small **dot** in a button's colour marks the control that button presses (back, home, extra).
 
+### Typing
+
+On the keyboard (device name, Wi-Fi password) the stick moves over the keys (hold it to keep moving)
+and CONFIRM types the highlighted key. **BACK deletes** a character (and leaves once the field is
+empty), and **EXTRA jumps to ✓** to finish: their coloured dots sit on those two keys. Push up from the
+top row to reach the buttons above the keyboard (SHOW, SAVE, HOME).
+
 ### Setting them up
 
 Controllers come with different colour buttons. In **Settings → CONTROLLER**, tap a button on the picture (or

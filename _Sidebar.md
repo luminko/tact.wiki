@@ -8,6 +8,7 @@
 - [Settings](Settings)
 - [Controller](Controller)
 - [Clearance](Clearance)
+- [Charging](Charging)
 
 **[Game modes](Game-Modes)**
 - [DETONATION](Detonation)
@@ -16,6 +17,7 @@
 - [PASSCODE](Passcode)
 - [RESPAWN WAVES](Respawn-Waves)
 - [SEQUENCE](Sequence)
+- [SUPPLY DROP](Supply-Drop)
 - [TEAM DEATHMATCH](Team-Deathmatch)
 - [UNDERWORLD COMMANDOS](Underworld-Commandos)
 

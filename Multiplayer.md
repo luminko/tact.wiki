@@ -54,8 +54,29 @@ device has reported, then shows the combined result and saves it to Stats.
 If a device can't reach the host (out of range, switched off), the host can choose
 **END WITHOUT WAITING FOR DEVICES**; that device is shown as having no result.
 
+## Out of Wi-Fi range: devices relay for each other
+
+Every device joins the Wi-Fi network at the start. If one is then taken out of the network's range, it
+keeps in touch with the host **through the other devices**: messages hop from device to device (up to a
+few hops) until they reach the host. Syncing, starting, playing and sending results all work this way,
+so devices can be spread across a field bigger than one Wi-Fi network covers.
+
+- The host gets an acknowledgement from every device it sends to, relayed or not.
+- A relayed device goes back on Wi-Fi by itself when it's in range again.
+- The [phone remote](Phone-Remote) only connects to the host (only the host's network to join). Devices
+  that are relayed still show their live stats on it.
+
+## Testing connections
+
+On the host, **CONNECTIVITY → TEST LINKS** opens **TEST CONNECTIONS**: every linked device is pinged
+every 5 seconds, showing how it's reached (**WI-FI**, **RELAY** with the number of hops, or
+**NO LINK**), its response time, signal strength and how many pings it answered. Walk a device around
+the field to find where it still reaches.
+
 ## Dropped connections
 
+- In every multiplayer game, a yellow **NO LINK** warning appears at the top of the screen while a device
+  can't reach the host (on the host: which device, or how many).
 - A game carries on if a device loses the connection mid-game. Its result is sent once it's back.
 - A device that drops out of the session **rejoins it by itself**, with the same colour, when the network
   is back. The host keeps showing it (as *offline*) in the meantime.
@@ -87,5 +108,6 @@ when it is. The Wi-Fi icon at the top turns grey while the radio rests.
 | PASSCODE | A lock with its own code | How many codes were cracked |
 | RESPAWN WAVES | A spawn point, all on the same waves | The wave each spawn point reached |
 | SEQUENCE | A bomb (DISARM ONLY: each with its own random sequence) | Infiltrators win if any bomb detonates |
+| SUPPLY DROP | A place where drops land, in turn | Each team's claimed drops are added up |
 | TEAM DEATHMATCH | One team's respawn point | Last team standing, or fewest deaths |
 | UNDERWORLD COMMANDOS | A terminal with its own random steps | How many devices completed the mission |

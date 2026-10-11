@@ -1,5 +1,6 @@
 Some missions are **CLASSIFIED**: they're on every TACT, ready to play once the device has clearance.
-You get clearance with a **clearance code**. The first is [UNDERWORLD COMMANDOS](Underworld-Commandos).
+You get clearance with a **clearance code**. The missions so far are [UNDERWORLD COMMANDOS](Underworld-Commandos)
+and [SUPPLY DROP](Supply-Drop); each has its own code.
 
 A classified mode shows **CLASSIFIED** in **GAME MODES** and is listed last. Tapping it opens
 **Clearance**.
