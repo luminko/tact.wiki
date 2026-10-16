@@ -29,6 +29,8 @@ The drops must fit in the game: if they don't, TACT says how many fit.
   drop closes.
 - **Hold your team's tile** (or your team's button on the [controller](Controller)) for the hold time to
   claim it. A bar fills while you hold; let go and it drains at half speed, so you can pick it back up.
+- On a device with an NFC reader, holding your **team tag** on it claims the drop too
+  ([NFC tags](NFC-Tags); **TEAM TAGS** on the SUPPLY DROPS step registers them).
 - **OVERTIME**: if the drop's time runs out while a team is still holding, it stays open (CLAIM IT OR
   LOSE IT) until they finish or let go.
 - **CLAIMED BY** (team) or **DROP LOST** shows for a few seconds, then the device goes back to STANDBY.

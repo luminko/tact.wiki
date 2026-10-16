@@ -1,9 +1,6 @@
 Up to four TACT devices can play one game together: one **host** and up to three devices that **join**
 it. Each device plays for one team colour.
 
-> Multiplayer has so far only been tested on a single device. Expect rough edges until it has been
-> tried with several.
-
 ## 1. Get every device on the same Wi-Fi network
 
 <img src="images/connectivity.png" width="360" alt="Connectivity">
@@ -11,12 +8,15 @@ it. Each device plays for one team colour.
 Open **CONNECTIVITY → WI-FI** on each device. Either:
 
 - **JOIN WI-FI**: pick a network from the list and enter its password. Other TACT devices' networks
-  (named `TACT-<device name>`) are joined without a password prompt.
+  (named `TACT-<device name>`) are joined with your **squad key** ([Connecting](Connecting#squad-key)).
 - **Saved passwords**: leave **SAVE** ticked when entering a password, and that network joins without asking
   next time (it shows **SAVED** in the list). Press and hold a saved network to forget it.
 - **CREATE NETWORK**: this device makes its own network, `TACT-<device name>`. Useful on a field with
   no Wi-Fi: create it on one device and join it from the others. The screen shows the network's
   password, for joining from a phone or laptop.
+
+Your TACT network's password is your **squad key**, the same on all your units: see
+[Connecting](Connecting#squad-key).
 
 ## 2. Link the devices
 
@@ -72,6 +72,9 @@ On the host, **CONNECTIVITY → TEST LINKS** opens **TEST CONNECTIONS**: every l
 every 5 seconds, showing how it's reached (**WI-FI**, **RELAY** with the number of hops, or
 **NO LINK**), its response time, signal strength and how many pings it answered. Walk a device around
 the field to find where it still reaches.
+
+A linked device has **TEST LINKS** too: it pings the host, so whoever carries it sees its own link
+(**HOST: name**) while walking the field. Both ends can run the test at the same time.
 
 ## Dropped connections
 

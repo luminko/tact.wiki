@@ -10,6 +10,18 @@
 | [UNDERWORLD COMMANDOS](Underworld-Commandos) (CLASSIFIED) | Bring a terminal back online: 1–5 random minigames against the clock | — | ✓ | ✓ |
 | [TEAM DEATHMATCH](Team-Deathmatch) | Respawn tickets per team; last team standing, or fewest deaths, wins | 2–4 colours | ✓ | ✓ |
 
+**COMING SOON**: these are on the GAME MODES screen already and arrive in future updates.
+
+| Mode | In short | Teams | Solo | Multi |
+|---|---|---|---|---|
+| [DATA HEIST](Data-Heist) | Smuggle drives between stations, upload and broadcast the data; defenders unhack | Hackers vs Defenders, or a team race | ✓ (upload only) | ✓ |
+| [DEAD DROP](Dead-Drop) | Courier your team's package tag round a secret route of drops | 2–4 colours | ✓ | ✓ |
+| [INTEL SWEEP](Intel-Sweep) | Find the hidden intel tags and bank them for your team | 2–4 colours | ✓ | ✓ |
+| [VIP ESCORT](VIP-Escort) | Get the VIP to the extraction point before time runs out | Escort vs Attackers | ✓ | ✓ |
+
+DEAD DROP, INTEL SWEEP and VIP ESCORT are played with [NFC tags](NFC-Tags); DATA HEIST with printed cards
+or NFC tags. VIP ESCORT works without an NFC reader too.
+
 Every mode's setup starts with **GAME DURATION**, and ends on a **READY** screen with the start
 countdown ([Getting started](Getting-Started#setting-up-a-game)).
 
@@ -19,5 +31,4 @@ chosen in each team mode's **TEAM COLOURS** step ([Controller](Controller#teams-
 CLASSIFIED missions need clearance first ([Clearance](Clearance)). Until then they show **CLASSIFIED**
 and are listed after the other modes.
 
-**COMING SOON**: DATA HEIST, DEAD DROP, INTEL SWEEP and VIP ESCORT are on the GAME MODES screen already
-and arrive in future updates. Tap **INFO** and a tile to read what each one is about.
+Tap **INFO** and a tile to read what any mode is about.

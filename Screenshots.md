@@ -106,3 +106,12 @@ Every mode starts with the game duration and ends on READY.
 | **Settings: SYSTEM** | **Settings: SOUNDS** |
 | ![Settings: game](images/settings-game.png) | |
 | **Settings: GAME** | |
+
+## Phone remote
+
+The [phone remote](Phone-Remote)'s page, in a phone's browser.
+
+| | | |
+|---|---|---|
+| <img src="images/remote-modes.png" width="240" alt="Game modes"> | <img src="images/remote-setup.png" width="240" alt="Setup"> | <img src="images/remote-results.png" width="240" alt="Results"> |
+| **Game modes** | **Setup**: options, players and READY | **Results** |

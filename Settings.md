@@ -9,6 +9,7 @@
 | Brightness | 5–100 % | 80 % | Screen brightness, applied as you drag |
 | Flip screen | on / off | off | Turns the picture and touch upside down, straight away |
 | Device name | up to 16 characters | `UNIT-xxxx` | How other devices see this one in multiplayer |
+| Squad key | 8–63 characters | not set | The password of your TACT network, the same on all your units ([Connecting](Connecting#squad-key)) |
 | Stats sessions kept | 10–200 | 100 | How many sessions [Stats](Stats) keeps |
 | Check for updates | — | — | Looks for a newer version and installs it ([Updating](Updating)) |
 | Clearance | — | — | Device ID, CLASSIFIED missions and whether they're cleared, SYNC ([Clearance](Clearance)) |

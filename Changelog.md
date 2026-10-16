@@ -2,6 +2,26 @@ Versions are `major.minor.patch`: the minor number goes up for new features, the
 and interface changes. Published versions are on the
 [GitHub Releases page](https://github.com/luminko/tact/releases); see [Updating](Updating).
 
+## Next version (1.7, in development)
+- **New phone remote.** Instead of a copy of the host's screen, the phone has its own page: pick a game
+  mode, set every option, choose the players and team colours, SYNC and START (with the start countdown),
+  END GAME, and see the results table. The host's screen follows what the phone sets. The phone counts
+  down with the devices, and shows PASSCODE's codes and DATA HEIST's drive codes and PINs during the game.
+  It uses far less of the network. See [Phone remote](Phone-Remote).
+- **NFC tags**: register tags for the modes played with them (Settings → GAME → NFC tags, or REGISTER in
+  a mode's setup). See [NFC tags](NFC-Tags).
+- SUPPLY DROP: a team tag on the reader claims a drop too.
+- **TEST LINKS on linked devices**: each device can test its own link to the host.
+- The touch screen and NFC reader recover by themselves if they stop answering, and a busy moment no
+  longer counts as the controller disconnecting. ABOUT counts these under Connection faults.
+- **COMING SOON**: DATA HEIST, DEAD DROP, INTEL SWEEP and VIP ESCORT now have their own pages.
+- **Squad key**: a TACT network's password is now one you choose, the same on all your units
+  (Settings → Squad key), instead of one password shared by every TACT.
+- **Battery on the host**: CONNECTIVITY, READY and the phone remote show each linked device's battery,
+  amber when low and red when nearly empty.
+- The battery percentage reaches 0% when TACT switches itself off to protect the battery.
+- Wi-Fi follows UK channel and power rules.
+
 ## 1.6 — Mesh network
 
 ### 1.6.0
