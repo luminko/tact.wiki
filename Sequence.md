@@ -18,7 +18,7 @@ on-screen arrows are then hidden).
      starts.
    - **DISARM ONLY**: the bomb starts armed with a random sequence, and goes off when the game time runs
      out. Response must disarm it before then.
-4. **FUSE**: seconds from armed to detonation, 10–300 s in steps of 5 (ARM & DISARM), or
+4. **FUSE**: time from armed to detonation, 0:10 to 5:00 in steps of 5 seconds (ARM & DISARM), or
    **NUMBER OF ARROWS**: how long the random sequence is, 4–10 (DISARM ONLY). Each device makes up its
    own random sequence when the game starts.
 5. **READY**

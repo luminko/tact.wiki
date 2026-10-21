@@ -27,6 +27,10 @@ A tag is registered once: what it is is written on the tag itself, so it works o
 The number counts up after each write, so a batch of INTEL tags goes quickly: hold the next tag on, tap
 WRITE TAG again. **CLEAR TAG** wipes the registration.
 
+**AUTO** registers a batch without tapping anything: each blank tag put on the reader is written straight
+away and the number counts up. Lift it off and put the next one on. Tags that are already registered are
+left as they are.
+
 Opened from a mode's setup, **Register as** is fixed to that mode's kind of tag.
 
 ## Tips

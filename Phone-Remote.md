@@ -12,7 +12,8 @@ network: the devices' own links come first.
 <img src="images/remote-connectivity.png" width="360" alt="CONNECTIVITY: the phone remote's address and PIN"> <img src="images/remote-pin.png" width="220" alt="Entering the PIN">
 
 1. On the host, open **CONNECTIVITY** and choose **HOST** (see [Multiplayer](Multiplayer)). The device
-   link card shows **PHONE REMOTE**, a **PIN**, and the address to open, for example `http://192.168.4.1`.
+   link card shows **PHONE REMOTE**, a **PIN**, a **VIEW** code for viewers, and the address to open, for
+   example `http://192.168.4.1`. Hosting creates the host's own network if it isn't on one.
 2. Join the phone to the **same Wi-Fi** as the host:
    - the host's own network (`TACT-<device name>`, password: your squad key, shown on the host's CONNECTIVITY screen), or
    - the same home network or hotspot the host has joined.
@@ -21,9 +22,19 @@ network: the devices' own links come first.
 3. Type the address into the phone's browser, including `http://`.
 4. Enter the **PIN**.
 
+**PHONE QR** (on the host's CONNECTIVITY screen) is quicker: scan the first code to join the host's own
+network, then the second to open the remote, signed in.
+
 One phone can be the remote at a time. Others are told another phone is already the remote, until it
-chooses **DISCONNECT** (or has been gone for a minute). The phone doesn't count towards the session's
-4 devices: the host's own network has room for it as well.
+chooses **DISCONNECT** (or has been gone for a minute). Phones don't count towards the session's
+4 devices.
+
+## Viewers
+
+Up to **6 more phones** can watch the game as **viewers**: the same page, live state and stats, without
+the buttons. Viewers sign in with the **VIEW** code shown on the host's CONNECTIVITY screen, which works
+for the whole session, or by scanning **FOR VIEWERS** on PHONE QR. On the remote, **ADD VIEWERS** shows
+the codes to scan from the phone.
 
 The PIN is new every time hosting starts, and changes again after each phone signs in: each PIN works
 once. After 5 wrong tries, the page waits 30 seconds before taking another.

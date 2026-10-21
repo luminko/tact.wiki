@@ -1,7 +1,5 @@
 > **In short:** Escort the VIP to the extraction point and hold the VIP tag on the reader to get out. The extraction can be hidden, or on the move. If time runs out, the attackers win.
 
-> **COMING SOON.** VIP ESCORT is on the GAME MODES screen and arrives in a future update.
-
 **VIP ESCORT** has two teams: the **ESCORT**, who get their VIP out, and the **ATTACKERS**, who stop
 them until the time runs out. The VIP carries the **VIP** [NFC tag](NFC-Tags). Every device is an
 extraction point; which one is live depends on the setup.

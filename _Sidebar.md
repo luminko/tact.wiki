@@ -22,12 +22,12 @@
 - [SUPPLY DROP](Supply-Drop)
 - [TEAM DEATHMATCH](Team-Deathmatch)
 - [UNDERWORLD COMMANDOS](Underworld-Commandos)
+- [VIP ESCORT](VIP-Escort)
 
 **Coming soon**
 - [DATA HEIST](Data-Heist)
 - [DEAD DROP](Dead-Drop)
 - [INTEL SWEEP](Intel-Sweep)
-- [VIP ESCORT](VIP-Escort)
 
 **More**
 - [Updating](Updating)

@@ -7,7 +7,7 @@ After the start-up screen, the main menu shows:
 | Item | What it's for |
 |---|---|
 | **GAME MODES** | Pick and set up a game |
-| **CONNECTIVITY** | Wi-Fi, and linking devices for multiplayer ([Multiplayer](Multiplayer)) |
+| **CONNECTIVITY** | Linking devices for multiplayer, the phone remote, and Wi-Fi ([Multiplayer](Multiplayer)) |
 | **STATS** | Games played and all-time stats ([Stats](Stats)) |
 | **SETTINGS** | Brightness, device name, sounds, game defaults ([Settings](Settings)) |
 | **ABOUT** | Firmware version, battery and device details |
@@ -19,8 +19,10 @@ the link state when the device is part of a multiplayer session.
 
 <img src="images/game-modes.png" width="360" alt="Game modes">
 
-**GAME MODES** shows one tile per mode, in alphabetical order. Under each name it says **SOLO** or
-**SOLO / MULTI**, the latter meaning the mode can be played across linked devices.
+**GAME MODES** shows three folders first (**CONTROL POINT**, **DEFUSAL** and **RESPAWN**: tap one to
+choose a mode inside it), then one tile per mission, in alphabetical order. Under each name it says
+**SOLO** or **SOLO / MULTI**, the latter meaning the mode can be played across linked devices
+([Game modes](Game-Modes)).
 
 - **Favourites**: press and hold a tile to make it a favourite. Favourites move to the front and show
   a star in the top-right corner. Press and hold again to remove it.

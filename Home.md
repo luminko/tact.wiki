@@ -2,21 +2,21 @@
 
 TACT is a handheld game controller for airsoft and other field games. It runs the game for you: it keeps
 the clock, handles the objective (a bomb, a control point, a passcode, respawn tickets), decides the
-winner and keeps the stats. Several TACT devices can link over Wi-Fi and play one game together.
+winner and keeps the stats. Several TACT devices can link by radio and play one game together.
 
 ![TACT main menu](images/main-menu.png)
 
-> **Version 1.6.0.** New versions are published on the
+> **Version 1.10.0.** New versions are published on the
 > [GitHub Releases page](https://github.com/luminko/tact/releases) and can be installed from the device
 > ([Updating](Updating)).
 
 ## Features
 
-- **Nine game modes**: DETONATION, DOMINATION, KING OF THE HILL, PASSCODE, RESPAWN WAVES, SEQUENCE,
-  SUPPLY DROP, TEAM DEATHMATCH and UNDERWORLD COMMANDOS.
+- **Ten game modes**: DETONATION, DOMINATION, KING OF THE HILL, PASSCODE, RESPAWN WAVES, SEQUENCE,
+  SUPPLY DROP, TEAM DEATHMATCH, UNDERWORLD COMMANDOS and VIP ESCORT.
   Every one can be played on a single device or across linked devices. SUPPLY DROP and UNDERWORLD
   COMMANDOS are CLASSIFIED missions, played with a clearance code ([Clearance](Clearance)).
-  **Coming soon**: DATA HEIST, DEAD DROP, INTEL SWEEP and VIP ESCORT ([Game modes](Game-Modes)).
+  **Coming soon**: DATA HEIST, DEAD DROP and INTEL SWEEP ([Game modes](Game-Modes)).
 - **NFC tags**: modes played with tags that players carry, hide and scan ([NFC tags](NFC-Tags)).
 - **Multiplayer**: one device hosts, up to three more join. The host sets the game up, every device
   starts on the same countdown, and the host collects everyone's results at the end.
@@ -35,7 +35,7 @@ winner and keeps the stats. Several TACT devices can link over Wi-Fi and play on
 | [Charging](Charging) | Charging by USB, battery life, low battery and storing TACT |
 | [Game modes](Game-Modes) | How each mode is set up, played and won |
 | [Connecting](Connecting) | Your squad key, linking units, joining a phone, fixing connection problems |
-| [Multiplayer](Multiplayer) | Networks, hosting and joining, dropped connections |
+| [Multiplayer](Multiplayer) | Hosting and joining, range and relaying, dropped connections |
 | [Phone remote](Phone-Remote) | Set up, start and end games and watch every device's live stats from a phone |
 | [NFC tags](NFC-Tags) | Registering tags for the modes played with them |
 | [Stats](Stats) | Sessions, the summary, and clearing stats |

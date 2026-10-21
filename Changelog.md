@@ -2,25 +2,42 @@ Versions are `major.minor.patch`: the minor number goes up for new features, the
 and interface changes. Published versions are on the
 [GitHub Releases page](https://github.com/luminko/tact/releases); see [Updating](Updating).
 
-## Next version (1.7, in development)
+## 1.10 — Improved range
+
+### 1.10.0
+- **Improved range.** Linked devices now talk to each other directly by a long range radio link,
+  instead of over Wi-Fi. Joined devices don't need a Wi-Fi network at all: just **JOIN** and pick the
+  host. Only the host runs a network, for the phone remote. Devices still relay for each other when one
+  is out of reach. See [Multiplayer](Multiplayer).
+- **All devices in a game must be on 1.10.0.** A device on an older version shows **UPDATE NEEDED**.
+- **New game mode: VIP ESCORT.** Get the VIP to the extraction point; the extraction can be open,
+  hidden until later, or on the move. Works without an NFC reader too. See [VIP Escort](VIP-Escort).
+- **Game mode folders**: CONTROL POINT (DOMINATION, KING OF THE HILL), DEFUSAL (DETONATION, PASSCODE,
+  SEQUENCE) and RESPAWN (TEAM DEATHMATCH, RESPAWN WAVES). See [Game modes](Game-Modes).
+- **HOST A SESSION**: choose the host's own colour and check the squad key before hosting. Joining
+  devices are only offered the colours nobody has taken.
+- **Phone remote**: **PHONE QR** on the host to connect a phone by scanning, and up to 6 **viewers**
+  who watch the game alongside the phone running it. See [Phone remote](Phone-Remote).
 - **New phone remote.** Instead of a copy of the host's screen, the phone has its own page: pick a game
   mode, set every option, choose the players and team colours, SYNC and START (with the start countdown),
   END GAME, and see the results table. The host's screen follows what the phone sets. The phone counts
-  down with the devices, and shows PASSCODE's codes and DATA HEIST's drive codes and PINs during the game.
-  It uses far less of the network. See [Phone remote](Phone-Remote).
+  down with the devices, and shows PASSCODE's codes during the game. RESPAWN WAVES shows how often
+  players respawn.
+- DETONATION: the hold times go up to 4 minutes, and they and the fuse are set in minutes and seconds.
+  SEQUENCE's fuse too.
 - **NFC tags**: register tags for the modes played with them (Settings → GAME → NFC tags, or REGISTER in
-  a mode's setup). See [NFC tags](NFC-Tags).
+  a mode's setup). **AUTO** writes each blank tag as it's put on the reader. See [NFC tags](NFC-Tags).
 - SUPPLY DROP: a team tag on the reader claims a drop too.
 - **TEST LINKS on linked devices**: each device can test its own link to the host.
 - The touch screen and NFC reader recover by themselves if they stop answering, and a busy moment no
   longer counts as the controller disconnecting. ABOUT counts these under Connection faults.
-- **COMING SOON**: DATA HEIST, DEAD DROP, INTEL SWEEP and VIP ESCORT now have their own pages.
-- **Squad key**: a TACT network's password is now one you choose, the same on all your units
-  (Settings → Squad key), instead of one password shared by every TACT.
+- **Squad key**: your units' link and TACT network are protected by a key you choose, the same on all
+  your units (Settings → Squad key), instead of one password shared by every TACT.
 - **Battery on the host**: CONNECTIVITY, READY and the phone remote show each linked device's battery,
   amber when low and red when nearly empty.
 - The battery percentage reaches 0% when TACT switches itself off to protect the battery.
 - Wi-Fi follows UK channel and power rules.
+- Fixes for SUPPLY DROP and UNDERWORLD COMMANDOS, and minor UI improvements.
 
 ## 1.6 — Mesh network
 

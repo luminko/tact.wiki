@@ -13,9 +13,9 @@ team tries to disarm it before the fuse runs out.
    - **ARM & DISARM**: the bomb starts safe. Infiltrators must arm it, then the fuse starts.
    - **DISARM ONLY**: the bomb starts armed and goes off when the game time runs out. Response must
      disarm it before then.
-4. **HOLD TIMES**: *seconds to arm* and *seconds to disarm*, side by side (1–30 s each). DISARM ONLY
+4. **HOLD TIMES**: *time to arm* and *time to disarm*, side by side, in minutes and seconds (1 second to 4 minutes each). DISARM ONLY
    only asks for the disarm time.
-5. **FUSE**: seconds from armed to detonation, 10–300 s in steps of 5 (ARM & DISARM only).
+5. **FUSE**: time from armed to detonation, 0:10 to 5:00 in steps of 5 seconds (ARM & DISARM only).
 6. **READY**
 
 The hold times and fuse are remembered for the next game, even after the device is switched off.
